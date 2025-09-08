@@ -1,0 +1,185 @@
+/* General Styling */
+
+body {
+
+  font-family: "Poppins", sans-serif;
+
+  margin: 0; padding: 20px;
+
+  background: linear-gradient(135deg, #e0f7fa, #f3e5f5);
+
+  transition: background 0.5s, color 0.5s;
+
+}
+
+header {
+
+  text-align: center;
+
+  margin-bottom: 30px;
+
+}
+
+h1.glow {
+
+  font-size: 3rem;
+
+  color: #4a148c;
+
+  text-shadow: 0 0 8px #ab47bc, 0 0 15px #8e24aa;
+
+  animation: glowPulse 2s infinite alternate;
+
+}
+
+#tagline {
+
+  font-size: 1.2rem;
+
+  color: #374151;
+
+  margin-top: 8px;
+
+  min-height: 25px;
+
+}
+
+/* Card Design */
+
+.card {
+
+  background: #fff;
+
+  margin: 20px auto;
+
+  padding: 20px;
+
+  border-radius: 20px;
+
+  width: 90%; max-width: 650px;
+
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+
+  animation: fadeInUp 1.2s ease;
+
+  transition: transform 0.3s, box-shadow 0.3s;
+
+}
+
+.card:hover {
+
+  transform: scale(1.03);
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+
+}
+
+h2 {
+
+  color: #6a1b9a;
+
+  margin-bottom: 10px;
+
+  border-left: 6px solid #ab47bc;
+
+  padding-left: 8px;
+
+}
+
+ul { list-style: none; padding: 0; }
+
+li { margin-bottom: 10px; }
+
+/* Button */
+
+button {
+
+  display: block;
+
+  margin: 12px auto;
+
+  background: #6a1b9a;
+
+  color: white;
+
+  padding: 12px 24px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-size: 1rem;
+
+  transition: background 0.4s, transform 0.2s;
+
+}
+
+button:hover {
+
+  background: #43a047;
+
+  transform: scale(1.05);
+
+}
+
+/* Footer */
+
+footer {
+
+  text-align: center;
+
+  margin-top: 40px;
+
+  color: #4b5563;
+
+  font-size: 0.9rem;
+
+}
+
+/* Dark Mode */
+
+body.dark {
+
+  background: #121212;
+
+  color: #e5e5e5;
+
+}
+
+body.dark .card {
+
+  background: #1e1e1e;
+
+  color: #f1f1f1;
+
+  box-shadow: 0 6px 15px rgba(255,255,255,0.1);
+
+}
+
+body.dark h1.glow {
+
+  color: #bb86fc;
+
+  text-shadow: 0 0 10px #bb86fc, 0 0 20px #6200ea;
+
+}
+
+/* Animations */
+
+@keyframes glowPulse {
+
+  from { text-shadow: 0 0 8px #ab47bc; }
+
+  to { text-shadow: 0 0 18px #8e24aa, 0 0 25px #4a148c; }
+
+}
+
+@keyframes fadeInUp {
+
+  from { opacity: 0; transform: translateY(40px); }
+
+  to { opacity: 1; transform: translateY(0); }
+
+}
